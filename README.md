@@ -1,4 +1,4 @@
 # opencv-harmonyos
-opencv for harmonyos
-FREETYPE=ON
-HARFBUZZ=ON
+opencv for harmonyos<br>
+✅ FREETYPE<br>
+✅ HARFBUZZ<br>
